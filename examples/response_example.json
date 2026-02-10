@@ -1,0 +1,126 @@
+{
+  "data": [
+    {
+      "project.id": "5808623",
+      "project": "demo-project",
+      "transaction": "/products/:id",
+      "p75(measurements.lcp)": 2345.67,
+      "p75(measurements.fcp)": 1234.56,
+      "p75(measurements.cls)": 0.05,
+      "p75(measurements.ttfb)": 456.78,
+      "p75(measurements.inp)": 123.45,
+      "performance_score(measurements.score.total)": 72,
+      "opportunity_score(measurements.score.total)": 2800,
+      "count()": 100,
+      "count_scores(measurements.score.lcp)": {
+        "good": 65,
+        "meh": 25,
+        "poor": 10
+      },
+      "count_scores(measurements.score.fcp)": {
+        "good": 80,
+        "meh": 15,
+        "poor": 5
+      },
+      "count_scores(measurements.score.cls)": {
+        "good": 90,
+        "meh": 8,
+        "poor": 2
+      },
+      "count_scores(measurements.score.ttfb)": {
+        "good": 70,
+        "meh": 20,
+        "poor": 10
+      },
+      "count_scores(measurements.score.inp)": {
+        "good": 85,
+        "meh": 10,
+        "poor": 5
+      },
+      "count_scores(measurements.score.total)": {
+        "good": 60,
+        "meh": 30,
+        "poor": 10
+      }
+    },
+    {
+      "project.id": "5808623",
+      "project": "demo-project",
+      "transaction": "/checkout",
+      "p75(measurements.lcp)": 3456.78,
+      "p75(measurements.fcp)": 1789.01,
+      "p75(measurements.cls)": 0.15,
+      "p75(measurements.ttfb)": 678.90,
+      "p75(measurements.inp)": 234.56,
+      "performance_score(measurements.score.total)": 45,
+      "opportunity_score(measurements.score.total)": 5500,
+      "count()": 150,
+      "count_scores(measurements.score.lcp)": {
+        "good": 40,
+        "meh": 35,
+        "poor": 25
+      },
+      "count_scores(measurements.score.fcp)": {
+        "good": 55,
+        "meh": 30,
+        "poor": 15
+      },
+      "count_scores(measurements.score.cls)": {
+        "good": 60,
+        "meh": 25,
+        "poor": 15
+      },
+      "count_scores(measurements.score.ttfb)": {
+        "good": 50,
+        "meh": 30,
+        "poor": 20
+      },
+      "count_scores(measurements.score.inp)": {
+        "good": 65,
+        "meh": 25,
+        "poor": 10
+      },
+      "count_scores(measurements.score.total)": {
+        "good": 35,
+        "meh": 40,
+        "poor": 25
+      }
+    }
+  ],
+  "meta": {
+    "fields": {
+      "project.id": "string",
+      "project": "string",
+      "transaction": "string",
+      "p75(measurements.lcp)": "duration",
+      "p75(measurements.fcp)": "duration",
+      "p75(measurements.cls)": "number",
+      "p75(measurements.ttfb)": "duration",
+      "p75(measurements.inp)": "duration",
+      "performance_score(measurements.score.total)": "number",
+      "opportunity_score(measurements.score.total)": "number",
+      "count()": "integer",
+      "count_scores(measurements.score.lcp)": "object",
+      "count_scores(measurements.score.fcp)": "object",
+      "count_scores(measurements.score.cls)": "object",
+      "count_scores(measurements.score.ttfb)": "object",
+      "count_scores(measurements.score.inp)": "object",
+      "count_scores(measurements.score.total)": "object"
+    },
+    "units": {
+      "p75(measurements.lcp)": "millisecond",
+      "p75(measurements.fcp)": "millisecond",
+      "p75(measurements.cls)": null,
+      "p75(measurements.ttfb)": "millisecond",
+      "p75(measurements.inp)": "millisecond",
+      "performance_score(measurements.score.total)": null,
+      "opportunity_score(measurements.score.total)": null,
+      "count()": null
+    },
+    "isMetricsData": false,
+    "isMetricsExtractedData": false,
+    "tips": {},
+    "datasetReason": "unchanged",
+    "dataset": "spans"
+  }
+}
